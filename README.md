@@ -3,7 +3,24 @@
 **AI-assisted civic issue reporting and municipal workflow prototype**  
 *Hackathon demonstration for a DNCC-inspired service workflow.*
 
+**Live demo:** https://civic-sync-ai-wine.vercel.app/  
+**Source code:** https://github.com/zarif-007/CivicSync-AI
+
 CivicSync AI demonstrates how a citizen report could be analyzed, mapped, routed to a municipal department and reviewed by staff. It is a prototype only: it is not an official DNCC service and does not send complaints to the government.
+
+## Contents
+
+- [Features](#features)
+- [Technology](#technology)
+- [Run the frontend](#run-the-frontend)
+- [Architecture overview](#architecture-overview)
+- [Configure real AI inference](#configure-real-ai-inference)
+- [Deploy a hackathon preview](#deploy-a-hackathon-preview)
+- [Demo accounts and data](#demo-accounts-and-data)
+- [DNCC simulation boundary](#dncc-simulation-boundary)
+- [Privacy and safety](#privacy-and-safety)
+- [Validation](#validation)
+- [Security posture](#security-posture)
 
 ## Features
 
